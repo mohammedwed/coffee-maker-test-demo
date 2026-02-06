@@ -1,0 +1,6 @@
+README.md
+setup.py
+coffeemaker.egg-info/PKG-INFO
+coffeemaker.egg-info/SOURCES.txt
+coffeemaker.egg-info/dependency_links.txt
+coffeemaker.egg-info/top_level.txt
